@@ -1,0 +1,21 @@
+###############################################################
+# Download only the Dark3R pretrained model weights.
+# Weights are saved to checkpoints/ in the repo root.
+#
+# Usage:
+#   python download/download_dataset.py download/config/pretrained_weights.yaml
+###############################################################
+
+dataset_links: download/dataset_links.yaml
+
+# Destination folder for model weights (relative to working directory).
+checkpoints_path: checkpoints/
+
+# If true, re-downloads even if the file already exists.
+force_overwrite: false
+
+# If false, deletes the .zip file immediately after extraction to save space.
+keep_zips: false
+
+# download pretrained weights 
+download_weights: true

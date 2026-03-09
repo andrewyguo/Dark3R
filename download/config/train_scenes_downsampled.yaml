@@ -1,0 +1,110 @@
+###############################################################
+# Scenes: train scenes only (7 scenes)
+# Exposures: training exposures only (4 per scene, 3 noisy + 1 clean)
+# Resolutions: downsampled_016 only 
+# Size: ~25 GB
+###############################################################
+
+zip_folder_path: data/zipped_dark3r
+unzip_folder_path: data/dark3r_dataset
+
+dataset_links: download/dataset_links.yaml
+
+# If false, deletes the .zip file immediately after extraction to save space.
+keep_zips: false
+
+# If true, re-downloads and re-extracts even if files exist.
+force_overwrite: false
+download_poses: true 
+
+to_download:
+  bc041_traincar:
+    iso102400_s1_00015:
+      - downsampled_016
+
+    iso102400_s1_00060:
+      - downsampled_016
+
+    iso102400_s1_00100:
+      - downsampled_016
+
+    iso102400_s1_00160:
+      - downsampled_016
+
+  bc042_chapel_table:
+    iso102400_s1_00025:
+      - downsampled_016
+
+    iso102400_s1_00100:
+      - downsampled_016
+
+    iso102400_s1_00160:
+      - downsampled_016
+
+    iso102400_s1_00250:
+      - downsampled_016
+
+  bc050_quad:
+    iso102400_s1_00200:
+      - downsampled_016
+
+    iso102400_s1_01250:
+      - downsampled_016
+
+    iso102400_s1_02000:
+      - downsampled_016
+
+    iso102400_s1_03200:
+      - downsampled_016
+
+  bc052_storefront:
+    iso102400_s1_00160:
+      - downsampled_016
+
+    iso102400_s1_01600:
+      - downsampled_016
+
+    iso102400_s1_02500:
+      - downsampled_016
+
+    iso102400_s1_04000:
+      - downsampled_016
+
+  bc070_table:
+    iso102400_s1_00040:
+      - downsampled_016
+
+    iso102400_s1_00250:
+      - downsampled_016
+
+    iso102400_s1_00400:
+      - downsampled_016
+
+    iso102400_s1_00640:
+      - downsampled_016
+
+  bc080_lamp:
+    iso102400_s1_00008:
+      - downsampled_016
+
+    iso102400_s1_00030:
+      - downsampled_016
+
+    iso102400_s1_00050:
+      - downsampled_016
+
+    iso102400_s1_00080:
+      - downsampled_016
+
+  bc081_bookshelf:
+    iso102400_s1_00030:
+      - downsampled_016
+
+    iso102400_s1_00200:
+      - downsampled_016
+
+    iso102400_s1_00320:
+      - downsampled_016
+
+    iso102400_s1_00500:
+      - downsampled_016

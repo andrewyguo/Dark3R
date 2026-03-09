@@ -1,0 +1,427 @@
+###############################################################
+# Scenes: all scenes (test (5), train (7), and extra (2))
+# Exposures: all exposures (9 per scene)
+# Resolutions: downsampled only 
+# Size: ~65 GB 
+###############################################################
+
+zip_folder_path: data/zipped_dark3r
+unzip_folder_path: data/dark3r_dataset
+
+dataset_links: download/dataset_links.yaml
+
+# If false, deletes the .zip file immediately after extraction to save space.
+keep_zips: false
+
+# If true, re-downloads and re-extracts even if files exist.
+force_overwrite: false
+
+download_poses: true 
+
+to_download:
+  bc040_chapel:
+    iso102400_s1_00080:
+      - downsampled_004
+      - downsampled_016
+
+    iso102400_s1_00125:
+      - downsampled_016
+
+    iso102400_s1_00200:
+      - downsampled_016
+
+    iso102400_s1_00320:
+      - downsampled_016
+
+    iso102400_s1_00500:
+      - downsampled_016
+
+    iso102400_s1_00800:
+      - downsampled_016
+
+    iso102400_s1_01250:
+      - downsampled_016
+
+    iso102400_s1_02000:
+      - downsampled_016
+
+    iso102400_s1_03200:
+      - downsampled_016
+
+  bc041_traincar:
+    iso102400_s1_00015:
+      - downsampled_004
+      - downsampled_016
+
+    iso102400_s1_00025:
+      - downsampled_016
+
+    iso102400_s1_00040:
+      - downsampled_016
+
+    iso102400_s1_00060:
+      - downsampled_016
+
+    iso102400_s1_00100:
+      - downsampled_016
+
+    iso102400_s1_00160:
+      - downsampled_016
+
+    iso102400_s1_00250:
+      - downsampled_016
+
+    iso102400_s1_00400:
+      - downsampled_016
+
+    iso102400_s1_00640:
+      - downsampled_016
+
+  bc042_chapel_table:
+    iso102400_s1_00025:
+      - downsampled_004
+      - downsampled_016
+
+    iso102400_s1_00040:
+      - downsampled_016
+
+    iso102400_s1_00060:
+      - downsampled_016
+
+    iso102400_s1_00100:
+      - downsampled_016
+
+    iso102400_s1_00160:
+      - downsampled_016
+
+    iso102400_s1_00250:
+      - downsampled_016
+
+    iso102400_s1_00400:
+      - downsampled_016
+
+    iso102400_s1_00640:
+      - downsampled_016
+
+    iso102400_s1_01000:
+      - downsampled_016
+
+  bc050_quad:
+    iso102400_s1_00200:
+      - downsampled_004
+      - downsampled_016
+
+    iso102400_s1_00320:
+      - downsampled_016
+
+    iso102400_s1_00500:
+      - downsampled_016
+
+    iso102400_s1_00800:
+      - downsampled_016
+
+    iso102400_s1_01250:
+      - downsampled_016
+
+    iso102400_s1_02000:
+      - downsampled_016
+
+    iso102400_s1_03200:
+      - downsampled_016
+
+    iso102400_s1_05000:
+      - downsampled_016
+
+    iso102400_s1_08000:
+      - downsampled_016
+
+  bc051_candle:
+    iso102400_s1_00010:
+      - downsampled_004
+      - downsampled_016
+
+    iso102400_s1_00015:
+      - downsampled_016
+
+    iso102400_s1_00025:
+      - downsampled_016
+
+    iso102400_s1_00040:
+      - downsampled_016
+
+    iso102400_s1_00060:
+      - downsampled_016
+
+    iso102400_s1_00100:
+      - downsampled_016
+
+    iso102400_s1_00160:
+      - downsampled_016
+
+    iso102400_s1_00250:
+      - downsampled_016
+
+    iso102400_s1_00400:
+      - downsampled_016
+
+  bc052_storefront:
+    iso102400_s1_00160:
+      - downsampled_004
+      - downsampled_016
+
+    iso102400_s1_00250:
+      - downsampled_016
+
+    iso102400_s1_00400:
+      - downsampled_016
+
+    iso102400_s1_00640:
+      - downsampled_016
+
+    iso102400_s1_01000:
+      - downsampled_016
+
+    iso102400_s1_01600:
+      - downsampled_016
+
+    iso102400_s1_02500:
+      - downsampled_016
+
+    iso102400_s1_04000:
+      - downsampled_016
+
+    iso102400_s1_06400:
+      - downsampled_016
+
+  bc053_arch:
+    iso102400_s1_00025:
+      - downsampled_004
+      - downsampled_016
+
+    iso102400_s1_00040:
+      - downsampled_016
+
+    iso102400_s1_00060:
+      - downsampled_016
+
+    iso102400_s1_00100:
+      - downsampled_016
+
+    iso102400_s1_00160:
+      - downsampled_016
+
+    iso102400_s1_00250:
+      - downsampled_016
+
+    iso102400_s1_00400:
+      - downsampled_016
+
+    iso102400_s1_00640:
+      - downsampled_016
+
+    iso102400_s1_01000:
+      - downsampled_016
+
+  bc060_statue:
+    iso102400_s1_00025:
+      - downsampled_004
+      - downsampled_016
+
+    iso102400_s1_00040:
+      - downsampled_016
+
+    iso102400_s1_00060:
+      - downsampled_016
+
+    iso102400_s1_00100:
+      - downsampled_016
+
+    iso102400_s1_00160:
+      - downsampled_016
+
+    iso102400_s1_00250:
+      - downsampled_016
+
+    iso102400_s1_00400:
+      - downsampled_016
+
+    iso102400_s1_00640:
+      - downsampled_016
+
+    iso102400_s1_01000:
+      - downsampled_016
+
+  bc061_fireplace:
+    iso102400_s1_00008:
+      - downsampled_004
+      - downsampled_016
+
+    iso102400_s1_00013:
+      - downsampled_016
+
+    iso102400_s1_00020:
+      - downsampled_016
+
+    iso102400_s1_00030:
+      - downsampled_016
+
+    iso102400_s1_00050:
+      - downsampled_016
+
+    iso102400_s1_00080:
+      - downsampled_016
+
+    iso102400_s1_00125:
+      - downsampled_016
+
+    iso102400_s1_00200:
+      - downsampled_016
+
+    iso102400_s1_00320:
+      - downsampled_016
+
+  bc070_table:
+    iso102400_s1_00040:
+      - downsampled_004
+      - downsampled_016
+
+    iso102400_s1_00060:
+      - downsampled_016
+
+    iso102400_s1_00100:
+      - downsampled_016
+
+    iso102400_s1_00160:
+      - downsampled_016
+
+    iso102400_s1_00250:
+      - downsampled_016
+
+    iso102400_s1_00400:
+      - downsampled_016
+
+    iso102400_s1_00640:
+      - downsampled_016
+
+    iso102400_s1_01000:
+      - downsampled_016
+
+    iso102400_s1_01600:
+      - downsampled_016
+
+  bc080_lamp:
+    iso102400_s1_00008:
+      - downsampled_004
+      - downsampled_016
+
+    iso102400_s1_00013:
+      - downsampled_016
+
+    iso102400_s1_00020:
+      - downsampled_016
+
+    iso102400_s1_00030:
+      - downsampled_016
+
+    iso102400_s1_00050:
+      - downsampled_016
+
+    iso102400_s1_00080:
+      - downsampled_016
+
+    iso102400_s1_00125:
+      - downsampled_016
+
+    iso102400_s1_00200:
+      - downsampled_016
+
+    iso102400_s1_00320:
+      - downsampled_016
+
+  bc081_bookshelf:
+    iso102400_s1_00030:
+      - downsampled_004
+      - downsampled_016
+
+    iso102400_s1_00050:
+      - downsampled_016
+
+    iso102400_s1_00080:
+      - downsampled_016
+
+    iso102400_s1_00125:
+      - downsampled_016
+
+    iso102400_s1_00200:
+      - downsampled_016
+
+    iso102400_s1_00320:
+      - downsampled_016
+
+    iso102400_s1_00500:
+      - downsampled_016
+
+    iso102400_s1_00800:
+      - downsampled_016
+
+    iso102400_s1_01250:
+      - downsampled_016
+
+  bc082_library:
+    iso102400_s1_00015:
+      - downsampled_004
+      - downsampled_016
+
+    iso102400_s1_00025:
+      - downsampled_016
+
+    iso102400_s1_00040:
+      - downsampled_016
+
+    iso102400_s1_00060:
+      - downsampled_016
+
+    iso102400_s1_00100:
+      - downsampled_016
+
+    iso102400_s1_00160:
+      - downsampled_016
+
+    iso102400_s1_00250:
+      - downsampled_016
+
+    iso102400_s1_00400:
+      - downsampled_016
+
+    iso102400_s1_00640:
+      - downsampled_016
+
+  bc083_kitchen:
+    iso102400_s1_00025:
+      - downsampled_004
+      - downsampled_016
+
+    iso102400_s1_00040:
+      - downsampled_016
+
+    iso102400_s1_00060:
+      - downsampled_016
+
+    iso102400_s1_00100:
+      - downsampled_016
+
+    iso102400_s1_00160:
+      - downsampled_016
+
+    iso102400_s1_00250:
+      - downsampled_016
+
+    iso102400_s1_00400:
+      - downsampled_016
+
+    iso102400_s1_00640:
+      - downsampled_016
+
+    iso102400_s1_01000:
+      - downsampled_016
+

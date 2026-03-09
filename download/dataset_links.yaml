@@ -1,0 +1,418 @@
+###############################################################
+# 
+# DO NOT MODIFY THESE LINKS 
+# 
+###############################################################
+
+colmap_poses_only: https://www.dropbox.com/scl/fi/8f14tk2zdwbhpvflehyno/colmap_poses_only.zip?rlkey=pcfmlrvpawjuz5dhhbp3mfzx8&st=i7jzqjp8&dl=1
+colmap_full: https://www.dropbox.com/scl/fi/5jp4ufea9x718yamdp4di/colmap_full.zip?rlkey=njhhlgnaa9uqvmm8r0aa3cmx1&st=6wtmi0qk&dl=1
+synthetic_dataset: https://www.dropbox.com/scl/fi/44czks8cfy532wy3p5z0h/synthetic_dataset.zip?rlkey=867wnh85nivemnzddre19yd56&st=9hjdnpmx&dl=1
+canonical_depth: https://www.dropbox.com/scl/fi/zhc6402v1aaalxwhddk5w/canonical_depth.zip?rlkey=831veqefppu0c116mslikk4ic&st=n2vmlfx9&dl=1
+pretrained_weights: https://www.dropbox.com/scl/fi/xzoitmo6u7k2t1v8momds/dark3r_pretrained.zip?rlkey=v164b34ccv09fbat0vp0e4xdq&st=5lhwyrof&dl=1
+
+bc040_chapel:
+  iso102400_s1_00080:
+    downsampled_004: https://www.dropbox.com/scl/fi/37dgfa528g23jv68v1z3m/downsampled_004.zip?rlkey=yxwadu53sc3c3w3yn0xhzs3ut&dl=1
+    downsampled_016: https://www.dropbox.com/scl/fi/ww4jblp7ce529bldjycy8/downsampled_016.zip?rlkey=i6ju7ttowylhwfsi4wh1yeevm&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/udxd89bf7kzimf0nlhoc7/images_arw.zip?rlkey=y109vlnr8ze0aie18oy8ijt84&dl=1
+  iso102400_s1_00125:
+    downsampled_016: https://www.dropbox.com/scl/fi/5f0zhq151g1dc11rzwl26/downsampled_016.zip?rlkey=9bcjg0kf436w4timvc74pf8by&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/ripb9462capwdpjvps22c/images_arw.zip?rlkey=wq32mc7wfx3bt4w0jzbw9ywl0&dl=1
+  iso102400_s1_00200:
+    downsampled_016: https://www.dropbox.com/scl/fi/w03vp59hxop0aeizg07mg/downsampled_016.zip?rlkey=nanjowtngm53yyypjrafyllvi&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/xk0bbm5lbge886nv6vi2x/images_arw.zip?rlkey=gpq4ejvuatev0mvd8o7up78ur&dl=1
+  iso102400_s1_00320:
+    downsampled_016: https://www.dropbox.com/scl/fi/v5del15t8d4nhaymbjhdi/downsampled_016.zip?rlkey=dlq7ksosrm3ssa9pbbnvws0jm&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/hfb6rpw15es4ffvzgmuuk/images_arw.zip?rlkey=rko3z9n11o6wyl9smdh478wvx&dl=1
+  iso102400_s1_00500:
+    downsampled_016: https://www.dropbox.com/scl/fi/cgkyhnx03gvfdwtugw65n/downsampled_016.zip?rlkey=h0pqs57jclk5nirreudlbhfhm&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/a4i30y6xxjl2jkw5fsd3i/images_arw.zip?rlkey=ubt7dq4kzf3fculbzhtmwrye9&dl=1
+  iso102400_s1_00800:
+    downsampled_016: https://www.dropbox.com/scl/fi/2po2l51gfggjxerijy16v/downsampled_016.zip?rlkey=b5s9v5paozl1fwjqz9rz1psm2&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/i9t8u6dxq59fsyui9x3mg/images_arw.zip?rlkey=kq1fe9t4qylrvn1wdro3y9gol&dl=1
+  iso102400_s1_01250:
+    downsampled_016: https://www.dropbox.com/scl/fi/p5f5ojunj7doh8mgacoz4/downsampled_016.zip?rlkey=sy7u27so8cw5snrx2llnwl21t&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/b15q63nxtz3xonwvk7w1j/images_arw.zip?rlkey=8aayzp96rpth14h9378o96erx&dl=1
+  iso102400_s1_02000:
+    downsampled_016: https://www.dropbox.com/scl/fi/23umhskrcc4i79hm0jh8u/downsampled_016.zip?rlkey=5stc5ig9d9s311ziqehjpt1pd&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/no9seosuaw05rqzhl6efq/images_arw.zip?rlkey=69fop0qpql3clhcuk2bqbf0eq&dl=1
+  iso102400_s1_03200:
+    downsampled_016: https://www.dropbox.com/scl/fi/slk6i4fbep8aem6dre3cz/downsampled_016.zip?rlkey=3uene6ht9y5vx2pjlzzoigffj&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/rlphk8fmrmetmgtre4im5/images_arw.zip?rlkey=tf0tdhv5o80rp6c63amqd60es&dl=1
+bc041_traincar:
+  iso102400_s1_00015:
+    downsampled_004: https://www.dropbox.com/scl/fi/3dkspdnfzk4yevvxe2jek/downsampled_004.zip?rlkey=bclp3jpq1w71vsc8uacmpcavc&dl=1
+    downsampled_016: https://www.dropbox.com/scl/fi/muvy6k8n8irfxy3ymk0s5/downsampled_016.zip?rlkey=8q4z5wqlqbsbql7d53e61sljp&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/xg35udahu2w48wr9cqccb/images_arw.zip?rlkey=7kwdw8obg5267d5zomcffefac&dl=1
+  iso102400_s1_00025:
+    downsampled_016: https://www.dropbox.com/scl/fi/le06vlc61c1jiy75cgotf/downsampled_016.zip?rlkey=giy1uq17m01gc2pj5pkd5enux&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/xejkhem07omgotfrmsbyo/images_arw.zip?rlkey=2lbovra642vhh149c6v7cywbn&dl=1
+  iso102400_s1_00040:
+    downsampled_016: https://www.dropbox.com/scl/fi/w482nqaxpnrhn6jbuef85/downsampled_016.zip?rlkey=sl67iimnjone6tnseh0sjfrce&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/c331udgkn8lns5h1grrzg/images_arw.zip?rlkey=3haxn0q5uyka4xx9ljoa5euf8&dl=1
+  iso102400_s1_00060:
+    downsampled_016: https://www.dropbox.com/scl/fi/ht7it7podhwbvrqe1pa8q/downsampled_016.zip?rlkey=9je28wdma6751n2i6ieglbym2&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/dfizbzg0vr6ov8dymmnnt/images_arw.zip?rlkey=bpe3bcgi18zr3w0ytsshulof9&dl=1
+  iso102400_s1_00100:
+    downsampled_016: https://www.dropbox.com/scl/fi/b9aht05w4tq3sbmgml6ix/downsampled_016.zip?rlkey=acytxx1ubnadcgvw4xtv8n8br&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/ldyopenqk87akvlykywho/images_arw.zip?rlkey=tzexk5kp0u27z6vieyrmpa23o&dl=1
+  iso102400_s1_00160:
+    downsampled_016: https://www.dropbox.com/scl/fi/pee9egu58s3fa1oqic3ig/downsampled_016.zip?rlkey=j69phlxfiukyb8u1j5xwlqx6w&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/jo5nmqu3jgs2s0c31atbp/images_arw.zip?rlkey=puv06xjf5e8o2hqckz60a2mt1&dl=1
+  iso102400_s1_00250:
+    downsampled_016: https://www.dropbox.com/scl/fi/wiu4c5kp0tqdx9adng6zd/downsampled_016.zip?rlkey=4umbqotmnrgixbmvd5bkby4gi&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/bejbnrv6q24oyx9x6o6q9/images_arw.zip?rlkey=hoi9ds5ucp0z8re0udu9fbbk3&dl=1
+  iso102400_s1_00400:
+    downsampled_016: https://www.dropbox.com/scl/fi/wvtbzwnmck2y7bgux43vt/downsampled_016.zip?rlkey=gherbtb3bl0d3vzxb7gs6jrr8&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/vuyanvvqte1qeadpzrv2p/images_arw.zip?rlkey=2pi10s0zec8uhqqpa4j48ns7j&dl=1
+  iso102400_s1_00640:
+    downsampled_016: https://www.dropbox.com/scl/fi/cknqekmr1vhtqw6gyetxz/downsampled_016.zip?rlkey=34y33tlbo9qshj7uthlpi784w&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/yhb0uk3f5sd1l0n1udhyq/images_arw.zip?rlkey=wc8fi2o7pebqeij7gdosbf6ud&dl=1
+bc042_chapel_table:
+  iso102400_s1_00025:
+    downsampled_004: https://www.dropbox.com/scl/fi/rhcq6amayctsqk7t1ah6p/downsampled_004.zip?rlkey=coao5b665gtmr9gu0cxkg29ce&dl=1
+    downsampled_016: https://www.dropbox.com/scl/fi/b27qb4xou294endu9gobp/downsampled_016.zip?rlkey=j68j7dh44rusk8iyy48svtgos&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/w06tv7oqumy5gnbv0c7ba/images_arw.zip?rlkey=v3cnntd8kd50b2ba0g7rusj7c&dl=1
+  iso102400_s1_00040:
+    downsampled_016: https://www.dropbox.com/scl/fi/ilsn7ulupuv5kz9xdywep/downsampled_016.zip?rlkey=67cyg92we495vr2uembm64j08&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/b0l4g8x9x90pxm9rtrjoh/images_arw.zip?rlkey=gi5lu6s1kg2klhth2x0ijunef&dl=1
+  iso102400_s1_00060:
+    downsampled_016: https://www.dropbox.com/scl/fi/kngs2rjw9zowhlalizi0v/downsampled_016.zip?rlkey=05n2rvayb72ss5zpgfhtxs4fy&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/crpkkgkr5mkygi4ifzvaf/images_arw.zip?rlkey=hvziuy0u4frnpszfefglqd2oh&dl=1
+  iso102400_s1_00100:
+    downsampled_016: https://www.dropbox.com/scl/fi/fn8ssimqeog82l2r09iz9/downsampled_016.zip?rlkey=cnz56r0tmm8wz79nbek027chw&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/96o5cqhv01vtrvobduhf0/images_arw.zip?rlkey=3djdtjt8tvjmnv5j60enn3r9a&dl=1
+  iso102400_s1_00160:
+    downsampled_016: https://www.dropbox.com/scl/fi/6jn11ghf0dwgv2vsufbc4/downsampled_016.zip?rlkey=ovfte2499uxhqqvf5jdcx4y0j&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/jiyr94lmqmk01wm26bxdi/images_arw.zip?rlkey=s2ob08dddfax23cgpgxmbff63&dl=1
+  iso102400_s1_00250:
+    downsampled_016: https://www.dropbox.com/scl/fi/zmj3k9w9cn6hbqzjpbq3q/downsampled_016.zip?rlkey=17ecqiookg762ygcxbog879pf&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/po2jjcqr6wwoo3qckx9hx/images_arw.zip?rlkey=puho2bmfs78rfm2c2i00zrfop&dl=1
+  iso102400_s1_00400:
+    downsampled_016: https://www.dropbox.com/scl/fi/6wldoxrtj908m8whda39d/downsampled_016.zip?rlkey=9gu1xfhyh1fza1e9b39g7cc5f&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/nufutiw9vuogsym5ucu2w/images_arw.zip?rlkey=i68k30963s71j8lfvf96f1ycn&dl=1
+  iso102400_s1_00640:
+    downsampled_016: https://www.dropbox.com/scl/fi/8tknveb3jn0smyxxndthv/downsampled_016.zip?rlkey=7xt120bk4cnapz3ni50dmr0pi&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/1tqo3t34hy0cpyvjecv38/images_arw.zip?rlkey=rysgg0keibg76tb35u577hhmy&dl=1
+  iso102400_s1_01000:
+    downsampled_016: https://www.dropbox.com/scl/fi/g6i87wt8lvmf9fjf96z9e/downsampled_016.zip?rlkey=x34slbwcinumjxe2yblq4b4ry&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/wz30nimoypgtdzfpbzwb5/images_arw.zip?rlkey=qtixq2qgdm5ih1syeo7nw7g0c&dl=1
+bc050_quad:
+  iso102400_s1_00200:
+    downsampled_004: https://www.dropbox.com/scl/fi/hmi8msora7oj0s7j80o4n/downsampled_004.zip?rlkey=ajlu025k3gx53jbatu9vu2920&dl=1
+    downsampled_016: https://www.dropbox.com/scl/fi/znilcetlnao1gvodff1jg/downsampled_016.zip?rlkey=973kzla4q71c91jxpniqkl7cc&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/4t3gqrvqesf10rx97intw/images_arw.zip?rlkey=kl5ngx979rfqfoskgjoqhq2r9&dl=1
+  iso102400_s1_00320:
+    downsampled_016: https://www.dropbox.com/scl/fi/rum504o1wo9mki9b5sd76/downsampled_016.zip?rlkey=8h5v6ymv20yczy0r3dl2ndm5t&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/eefmpuuk4hp93u54047fs/images_arw.zip?rlkey=9bz9nrjfbnb5nycl7711p5ddv&dl=1
+  iso102400_s1_00500:
+    downsampled_016: https://www.dropbox.com/scl/fi/blf7d1ovfhz5dd2z4rjuj/downsampled_016.zip?rlkey=i84azvxomoj03ij5sqnhywm8n&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/r8a3vndladusaqvkd9zs2/images_arw.zip?rlkey=p10uwhcm0033vri1gzqzg649j&dl=1
+  iso102400_s1_00800:
+    downsampled_016: https://www.dropbox.com/scl/fi/trwby72fcouezrifnz5pg/downsampled_016.zip?rlkey=ftdvhihpuztjkr3keo9io8190&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/sjkycwhk9vbw17wejfv3b/images_arw.zip?rlkey=ywobdnjaxzeh06jioapdol5f0&dl=1
+  iso102400_s1_01250:
+    downsampled_016: https://www.dropbox.com/scl/fi/dr1sqmmaxzhr3jq1wcyh7/downsampled_016.zip?rlkey=tdlbj73k7h52bku30pqv8ub7b&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/8yzholdnrdal0na6nxd2c/images_arw.zip?rlkey=jmymaiheark3fua39cr8q7j8p&dl=1
+  iso102400_s1_02000:
+    downsampled_016: https://www.dropbox.com/scl/fi/m75amk3itzvwmtki5b3k1/downsampled_016.zip?rlkey=j15n44qy5rgb73c24id71jf5j&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/iq944074y4hs0dy4osafb/images_arw.zip?rlkey=hf1h4kqxokxtfq6m31qf2o2m2&dl=1
+  iso102400_s1_03200:
+    downsampled_016: https://www.dropbox.com/scl/fi/epewrrulnci0quld9en99/downsampled_016.zip?rlkey=ep3kx2uh12jfy8g8zlsp2f7vr&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/4wddt1lp34eol7180mb9z/images_arw.zip?rlkey=03xd6kgw5t3c9let879ntils2&dl=1
+  iso102400_s1_05000:
+    downsampled_016: https://www.dropbox.com/scl/fi/8bojuwrflssxpf5lhvhmh/downsampled_016.zip?rlkey=7nxdadukb282vuqwjkq75xd01&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/2007xdyqyo91wybvownsf/images_arw.zip?rlkey=bg6n2l25qdoaajtup2i87wfir&dl=1
+  iso102400_s1_08000:
+    downsampled_016: https://www.dropbox.com/scl/fi/1bo7w3fr8wqvh5zicon29/downsampled_016.zip?rlkey=7r8kjc11rert1o9b6o2rt5gaz&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/53m5v4rg9t0te5d1uijxf/images_arw.zip?rlkey=fab3jif74h8owj2ediu20isya&dl=1
+bc051_candle:
+  iso102400_s1_00010:
+    downsampled_004: https://www.dropbox.com/scl/fi/7hd5kctiwvg322x6ttcc7/downsampled_004.zip?rlkey=gao64batnq9owr8izsob55qmt&dl=1
+    downsampled_016: https://www.dropbox.com/scl/fi/cwjkpgqj8hr274uoo86lp/downsampled_016.zip?rlkey=3arilpibr0pc2cc6ccya9ibe5&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/mp5ooxbgx4y5xhymglgqv/images_arw.zip?rlkey=q70vzj5grwvk18oj50muw7hqu&dl=1
+  iso102400_s1_00015:
+    downsampled_016: https://www.dropbox.com/scl/fi/n4489z44j3moiobkh53jo/downsampled_016.zip?rlkey=u7y5aj15b4vq9znqaa6pzhs0r&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/8jt911zhutwd2xtfjhuw3/images_arw.zip?rlkey=7c9pgtr51clpbyb6zqkmldl5x&dl=1
+  iso102400_s1_00025:
+    downsampled_016: https://www.dropbox.com/scl/fi/vd5jl2v55mz2ctb6ntusn/downsampled_016.zip?rlkey=tmlb430ruisv7c6thlqpz5b4o&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/fenioeb72xu4mkcamk8jq/images_arw.zip?rlkey=m617tdtw1zc9sy17sujd7lt4l&dl=1
+  iso102400_s1_00040:
+    downsampled_016: https://www.dropbox.com/scl/fi/lou6lnyqplre7wjg4hxj6/downsampled_016.zip?rlkey=tqhfb3rtdo8zi6bdqrx20sv19&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/aixkf4wku6q6pcc9oq2vn/images_arw.zip?rlkey=n9bbu845gj231ngsss71p1mte&dl=1
+  iso102400_s1_00060:
+    downsampled_016: https://www.dropbox.com/scl/fi/l3uav5s6nc8u02ueh1ibz/downsampled_016.zip?rlkey=msvzs13fvv1n497f45z01lpgd&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/vhbgjj03n65uitvlia0e8/images_arw.zip?rlkey=qhz2gnxi2v4ux2d924byvn41m&dl=1
+  iso102400_s1_00100:
+    downsampled_016: https://www.dropbox.com/scl/fi/c1lpi6pyrm1a6tba1zi42/downsampled_016.zip?rlkey=s6mux6mjqkouo7ly1pqk9motg&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/clydegv7kdsywopb6ritq/images_arw.zip?rlkey=1yozj8kygxrx0c4dbmc44o2ui&dl=1
+  iso102400_s1_00160:
+    downsampled_016: https://www.dropbox.com/scl/fi/zn8fkus28ydof2wrebb04/downsampled_016.zip?rlkey=u3pprculzuv0nmd2sihtn13vo&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/e3m1uk1r5y9uq0crki7qi/images_arw.zip?rlkey=zhsmzyvr5jl2vb1jam24pq1d7&dl=1
+  iso102400_s1_00250:
+    downsampled_016: https://www.dropbox.com/scl/fi/01uxfw80kotm8fh67g86a/downsampled_016.zip?rlkey=5apu8tbs2r5fzbuzfi6ob7iyy&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/z0ewb9w0r6h43rz2snc1o/images_arw.zip?rlkey=axsf9tpbug6ujeqdzm5paciwd&dl=1
+  iso102400_s1_00400:
+    downsampled_016: https://www.dropbox.com/scl/fi/pblggyxjm0ifb7vk5ytuf/downsampled_016.zip?rlkey=gskqvxxmkcfs3hcx2c8fb61lp&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/fkm65tbzb3vbzpt43dvqz/images_arw.zip?rlkey=3qfr95yuntqtqn69ntoenjr0v&dl=1
+bc052_storefront:
+  iso102400_s1_00160:
+    downsampled_004: https://www.dropbox.com/scl/fi/w31unlfg8drnln3pk5g53/downsampled_004.zip?rlkey=rfjtvmij8y5fbgwgk07kzarxn&dl=1
+    downsampled_016: https://www.dropbox.com/scl/fi/29bb76lixxtvksbmv0c1q/downsampled_016.zip?rlkey=4de62h1n70vbqxlfkaiysljml&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/enmxtfhrg8hsv3b41ama6/images_arw.zip?rlkey=jmemtunai9iypvwgq6wzhu6w3&dl=1
+  iso102400_s1_00250:
+    downsampled_016: https://www.dropbox.com/scl/fi/dv4taude8l2lno6ixjxqd/downsampled_016.zip?rlkey=eknr491hk949hmrmfgxwhcbzq&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/10chholq6rtbph86ozjtd/images_arw.zip?rlkey=rwsax96b4mgnj87xjhde4hrno&dl=1
+  iso102400_s1_00400:
+    downsampled_016: https://www.dropbox.com/scl/fi/ow64ocjyqqg8aflm3rng5/downsampled_016.zip?rlkey=x9fuv7ir8bxh00ylu48w1sjga&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/8sq1urf0dcx4figxbvtfu/images_arw.zip?rlkey=whp17q6uf6wsxrq9kgiso4t7x&dl=1
+  iso102400_s1_00640:
+    downsampled_016: https://www.dropbox.com/scl/fi/evctxoiirhs4rxjhl72pt/downsampled_016.zip?rlkey=8bohhv0pnfyhj4b9dybczh10s&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/m3una8fk6nkgncctyzmmk/images_arw.zip?rlkey=yum7au8lcz84tdsj6ujwjwogl&dl=1
+  iso102400_s1_01000:
+    downsampled_016: https://www.dropbox.com/scl/fi/n2n5vzdj0z3nv3jdiyfda/downsampled_016.zip?rlkey=qxoi2tupnprekxbxghdouwxdc&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/8pheaw52e4y2oahrha3jn/images_arw.zip?rlkey=5ldl1lxq3sx8xi19bn2miut4e&dl=1
+  iso102400_s1_01600:
+    downsampled_016: https://www.dropbox.com/scl/fi/9kf7naphm6j9qjat9o27q/downsampled_016.zip?rlkey=j3pzkn1fokou8mqkk555gofx9&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/lx1izu6l0n802sp3w8x2c/images_arw.zip?rlkey=kxn7gq1pnxa3bl7859i1346ou&dl=1
+  iso102400_s1_02500:
+    downsampled_016: https://www.dropbox.com/scl/fi/slr8eptmgzfqbgsmm3a4z/downsampled_016.zip?rlkey=jrm0bnb8o6f7w0s3fccbr4elm&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/gnk6n0qpre22xbrxu3n7w/images_arw.zip?rlkey=xnepw8oqmuwwgqrheuloki63z&dl=1
+  iso102400_s1_04000:
+    downsampled_016: https://www.dropbox.com/scl/fi/yowcbvgtg2h1qe6napj88/downsampled_016.zip?rlkey=3dkymw7v60mgio0wu1tktt91g&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/h5qoetgxtcvy57e6byr1l/images_arw.zip?rlkey=eb6fkxqkg7km4lssjv8j57or7&dl=1
+  iso102400_s1_06400:
+    downsampled_016: https://www.dropbox.com/scl/fi/qnmb76phf7joxst347ef5/downsampled_016.zip?rlkey=mde30iudsgi6h7zgo4d4324nz&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/cmosd0r55z9hfn61jncgn/images_arw.zip?rlkey=inr1439tf2u8glwfs175z0qrj&dl=1
+bc053_arch:
+  iso102400_s1_00025:
+    downsampled_004: https://www.dropbox.com/scl/fi/76q47diqdbldf3k53torp/downsampled_004.zip?rlkey=g0gx75f6oyaakm3z9poyotedo&dl=1
+    downsampled_016: https://www.dropbox.com/scl/fi/kjab37rfbedds5yx5i32v/downsampled_016.zip?rlkey=pwoewhlu3qbmfney4ch0ml0oy&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/g95chwdnjjcpa8b1y64cl/images_arw.zip?rlkey=vcjs72roex1dy1f5835c1qwtb&dl=1
+  iso102400_s1_00040:
+    downsampled_016: https://www.dropbox.com/scl/fi/9i30wnpif0nj6eq41gfxg/downsampled_016.zip?rlkey=ldyvmrl0ymn0jec568xzzffr9&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/y8hjh0zr7wl3iiu9799ic/images_arw.zip?rlkey=mbha7shh3s1h6thkk5w1kydqf&dl=1
+  iso102400_s1_00060:
+    downsampled_016: https://www.dropbox.com/scl/fi/2odgs341zt3bopy09njys/downsampled_016.zip?rlkey=paa373c851ibt5pknkxlqdibs&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/16f6xxf2w0dfueoz6n9qy/images_arw.zip?rlkey=7yv7x4yjzr3b1792oswa95di7&dl=1
+  iso102400_s1_00100:
+    downsampled_016: https://www.dropbox.com/scl/fi/45icpdw0l3n04y2szr7k1/downsampled_016.zip?rlkey=2zvc5kb5mz1675wjgrhzq4oen&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/dwu0jboskb7z0fnluests/images_arw.zip?rlkey=sgm8cd2pzcc31kd9nda7toxmw&dl=1
+  iso102400_s1_00160:
+    downsampled_016: https://www.dropbox.com/scl/fi/idudyzy4te2zitwc3g0ws/downsampled_016.zip?rlkey=i4k5p7arn6i7u8zfqcguubpsv&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/vorampesiqj1b12mzjgzz/images_arw.zip?rlkey=68zh1kt7bjh16ulwrn77gyo0y&dl=1
+  iso102400_s1_00250:
+    downsampled_016: https://www.dropbox.com/scl/fi/zk2fv51u55zjc1pg9jtlk/downsampled_016.zip?rlkey=178h3rp118d5bvvma8f8vurfg&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/eo17fkkgvsmltkgjh1ap9/images_arw.zip?rlkey=k482d8rdosqhpq03r32eun84c&dl=1
+  iso102400_s1_00400:
+    downsampled_016: https://www.dropbox.com/scl/fi/st3llmh7mc36ol71egcon/downsampled_016.zip?rlkey=p9phx66qcdpmllhfi38hga0jk&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/i8bhxze9hlyehkn393ekl/images_arw.zip?rlkey=k2svx7ivlzz1wej9u3g00jiil&dl=1
+  iso102400_s1_00640:
+    downsampled_016: https://www.dropbox.com/scl/fi/l28iza4l0czl7ehivfsyq/downsampled_016.zip?rlkey=29hot4m3qigdxmgurpxduxmnq&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/309sbmql5aahoglq8euht/images_arw.zip?rlkey=rj6m62ha0lxo171ynt8rqauxt&dl=1
+  iso102400_s1_01000:
+    downsampled_016: https://www.dropbox.com/scl/fi/5aa5cy8nrvqwgxp9c4mqs/downsampled_016.zip?rlkey=2994txmyyd0jf506j8obunp9j&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/90hxf3nue4cmv1mjfoedo/images_arw.zip?rlkey=kqpwbssgchizi2l1dd0scmvz9&dl=1
+bc060_statue:
+  iso102400_s1_00025:
+    downsampled_004: https://www.dropbox.com/scl/fi/d6ll38g9ftqltvwc1obkd/downsampled_004.zip?rlkey=n61zyh8yq4tow3det7mrww164&dl=1
+    downsampled_016: https://www.dropbox.com/scl/fi/2n7do44ij3gbtg3z1g7tz/downsampled_016.zip?rlkey=0ijk5e9uyq541qhainkdlbk5y&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/3mg23su6zc5pv92ey37vv/images_arw.zip?rlkey=a4usdg3h4w2575q4xsx3oy4xi&dl=1
+  iso102400_s1_00040:
+    downsampled_016: https://www.dropbox.com/scl/fi/0oz95w1zrzjknn91cusyo/downsampled_016.zip?rlkey=cd5r30z1v5f6dsdccv2gj27l3&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/2jd56j65cp91l8yf6wcll/images_arw.zip?rlkey=qidkuxdeqthviwoctckkeqz2n&dl=1
+  iso102400_s1_00060:
+    downsampled_016: https://www.dropbox.com/scl/fi/smm86no67aomiyhxxtd7b/downsampled_016.zip?rlkey=mknpvk1rfzpg6g87m7q82br11&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/n0w2i75gosl7fizc21h1j/images_arw.zip?rlkey=nrkgq1ebz595sppirsmn5akpf&dl=1
+  iso102400_s1_00100:
+    downsampled_016: https://www.dropbox.com/scl/fi/cjeaoxumjngi0bw6l74oq/downsampled_016.zip?rlkey=phuyh6j9dgamtnrtjtepxk30c&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/99ddln3wsnv241p7vf9bm/images_arw.zip?rlkey=5eyu60dz7szrfky04irr8t5sx&dl=1
+  iso102400_s1_00160:
+    downsampled_016: https://www.dropbox.com/scl/fi/b1fuxbpd0upih9s2d8d6x/downsampled_016.zip?rlkey=ojqciyh8ylu6egxku9qkb5xqx&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/cnbfvbz4zsnfn33sxku69/images_arw.zip?rlkey=nne77rz8unj8ekt72uo72ifc6&dl=1
+  iso102400_s1_00250:
+    downsampled_016: https://www.dropbox.com/scl/fi/2t0c33pjggehdno31xbs2/downsampled_016.zip?rlkey=ifkkgdvygvupjwufugaimaipg&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/5ls33gr9ozpa0pr01y0cm/images_arw.zip?rlkey=28r5oq03fvdtzq4bcsfq2xxt4&dl=1
+  iso102400_s1_00400:
+    downsampled_016: https://www.dropbox.com/scl/fi/59n7tuscmiiyezg8rd2z4/downsampled_016.zip?rlkey=skn31091pkatifhrdsl8zoxop&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/fg1rml0loor37e3mvtjwy/images_arw.zip?rlkey=nkj8j8rjbnnstvkqae85xsm2m&dl=1
+  iso102400_s1_00640:
+    downsampled_016: https://www.dropbox.com/scl/fi/cyvwty7io13kf5d8rvr0m/downsampled_016.zip?rlkey=u5kph9b4d1nu7om7rqhojcliw&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/bn02m9x7o3mgtwgdwqjoo/images_arw.zip?rlkey=4afobe8cr8kbc0f4erqidmjsg&dl=1
+  iso102400_s1_01000:
+    downsampled_016: https://www.dropbox.com/scl/fi/52h3cqcui6wcbgddxyk5n/downsampled_016.zip?rlkey=2d0sy8x6yu8giz1b8onz3lgn0&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/braw8b7rywckprixx0odf/images_arw.zip?rlkey=y5j40yn41kyqph0a9g3gfidk3&dl=1
+bc061_fireplace:
+  iso102400_s1_00008:
+    downsampled_004: https://www.dropbox.com/scl/fi/gpvs1qfij3l4i211yi9bv/downsampled_004.zip?rlkey=6gs2avacgejtfasa5ekpq8hu3&dl=1
+    downsampled_016: https://www.dropbox.com/scl/fi/ck0fgxevw8feu757nvpvb/downsampled_016.zip?rlkey=yn1l5r4j6d91r2lo2hzladeyc&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/ao9rlbe2nai34hkljkpar/images_arw.zip?rlkey=0n0qrlo5uf9bn8cdti06beneu&dl=1
+  iso102400_s1_00013:
+    downsampled_016: https://www.dropbox.com/scl/fi/09044xr3ne7t5esc1ucf2/downsampled_016.zip?rlkey=w3ixe2hoalap0bx211r1lw3ma&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/yczlukb175j684btv3vt0/images_arw.zip?rlkey=xryu485os00wr0sdx55cuueqh&dl=1
+  iso102400_s1_00020:
+    downsampled_016: https://www.dropbox.com/scl/fi/gdmzn48xfft5su6mpefgr/downsampled_016.zip?rlkey=2dcq75w0k6uu30vlo54qfksjo&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/ng61pc448m96an5h8dgql/images_arw.zip?rlkey=38lseocpurfhuczlq7l4j1f3f&dl=1
+  iso102400_s1_00030:
+    downsampled_016: https://www.dropbox.com/scl/fi/jv42srjdycs7or61iu2hk/downsampled_016.zip?rlkey=rc9oka0lh8sabas9si9ha8tbq&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/0skgmz5epvg671eyv4xbe/images_arw.zip?rlkey=pijns9lqjhhofpejg9buucnzt&dl=1
+  iso102400_s1_00050:
+    downsampled_016: https://www.dropbox.com/scl/fi/pj9e4h26u9s4x5mup94qa/downsampled_016.zip?rlkey=rdrga7jiv5wiww2ah2uty57cz&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/vpbwytgc2f1z7qn6m8t24/images_arw.zip?rlkey=q4siyrxtpxzlkd0byyge1j2ca&dl=1
+  iso102400_s1_00080:
+    downsampled_016: https://www.dropbox.com/scl/fi/branp7cyroqimcn9turkf/downsampled_016.zip?rlkey=83s1adne7si51ueciiglos16n&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/iak92fxr3gbcp6j17e100/images_arw.zip?rlkey=5hbugbhblr7aswtkdjc5ahikm&dl=1
+  iso102400_s1_00125:
+    downsampled_016: https://www.dropbox.com/scl/fi/3jd7dcxteqhy8tlgxcthl/downsampled_016.zip?rlkey=yr0u72yyeub9feg5qwpp9fnni&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/zdbbde0te8jucpwqn5q08/images_arw.zip?rlkey=11vvwxlk3ng40kx2l1e507zfl&dl=1
+  iso102400_s1_00200:
+    downsampled_016: https://www.dropbox.com/scl/fi/zkwyxpdjq5b37csxad6x0/downsampled_016.zip?rlkey=urde1w6z04xzfcem6cb7rx4qx&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/j2hygrogn3h5yircluqji/images_arw.zip?rlkey=byfulld8jpx6cctt7id2nsli8&dl=1
+  iso102400_s1_00320:
+    downsampled_016: https://www.dropbox.com/scl/fi/lkzropm8ernjrv83bwarw/downsampled_016.zip?rlkey=gtnktah3tugd26nch87ms3a7y&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/v0mrx0tsnf1germ2mkohv/images_arw.zip?rlkey=apesl988vp7pd9ncpdgkw0goh&dl=1
+bc070_table:
+  iso102400_s1_00040:
+    downsampled_004: https://www.dropbox.com/scl/fi/ybslp1792cqdti7ldobv2/downsampled_004.zip?rlkey=4660dm2ogidfpgp06a9pbxqa9&dl=1
+    downsampled_016: https://www.dropbox.com/scl/fi/b61afvv2yrk17owzpqh4c/downsampled_016.zip?rlkey=cth2sn3qmn1a4go6m12igobk6&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/ymhde0d7168m73hr2g2vo/images_arw.zip?rlkey=8gvtsrx9ke8m6rpo323h4zi58&dl=1
+  iso102400_s1_00060:
+    downsampled_016: https://www.dropbox.com/scl/fi/cgllapudf3ct17ubg69nb/downsampled_016.zip?rlkey=azpao4gtw2q90q3iq8jzc5fw3&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/vfbiqd4pu9c8f53097bbj/images_arw.zip?rlkey=qg6o1cwc9shyhszp62wgkcgmv&dl=1
+  iso102400_s1_00100:
+    downsampled_016: https://www.dropbox.com/scl/fi/fsws0f52pg1fkqkkuow28/downsampled_016.zip?rlkey=mwn8h6rotuuqmemc5w9jblx1f&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/nvtwsg425h3aa2g7h1zlk/images_arw.zip?rlkey=ao53uxscyp509u9yzsinyhuqf&dl=1
+  iso102400_s1_00160:
+    downsampled_016: https://www.dropbox.com/scl/fi/6fp4a2lbf29khaanjnr0b/downsampled_016.zip?rlkey=ym0ljtk7ocicev2atkohssptj&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/w5fdjzhm7sasghiysx851/images_arw.zip?rlkey=fa946wm494ok8n998ljf8c4xv&dl=1
+  iso102400_s1_00250:
+    downsampled_016: https://www.dropbox.com/scl/fi/i31mxcyyfrh5a657cp2sg/downsampled_016.zip?rlkey=w0vi9xuwbtiaxchmfw0sghnpa&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/8hx8ojivjl1yvo90d1sa0/images_arw.zip?rlkey=fgzfabm0rrqj39awy455cjs5y&dl=1
+  iso102400_s1_00400:
+    downsampled_016: https://www.dropbox.com/scl/fi/0netlx7ulgyf6ircrfxqt/downsampled_016.zip?rlkey=6qdkt0rhojjmeaqotctgwap7x&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/fgkcofcsdnrre9r5iqgcx/images_arw.zip?rlkey=8gt632d5i0u8ubf8sld3spwws&dl=1
+  iso102400_s1_00640:
+    downsampled_016: https://www.dropbox.com/scl/fi/qtobw4zm1ej5cbigeh3c6/downsampled_016.zip?rlkey=r1w96zcj1gnuixt2l9j1z58ja&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/aj1gdldn345okoo1n8qaf/images_arw.zip?rlkey=jnz6yq38nqfiifgbtz2awr0xa&dl=1
+  iso102400_s1_01000:
+    downsampled_016: https://www.dropbox.com/scl/fi/l5kz3nwblwy30xzmjf07u/downsampled_016.zip?rlkey=31pgiwdhbgqt28nuvvrbb49sv&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/eq74vvtnm8wpyjwz1spgz/images_arw.zip?rlkey=8mzyv6y0tvynxrw0pwpqnvucd&dl=1
+  iso102400_s1_01600:
+    downsampled_016: https://www.dropbox.com/scl/fi/b8gzvtjyis9kqce2cv99m/downsampled_016.zip?rlkey=lp9ezxhg3qt1n9vm72x4xiu3e&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/2cbof60vl1b1xr0ka353c/images_arw.zip?rlkey=q3e8azi8jo82ynax1g1f1pqai&dl=1
+bc080_lamp:
+  iso102400_s1_00008:
+    downsampled_004: https://www.dropbox.com/scl/fi/9r8my7frs3ncfce4vy11q/downsampled_004.zip?rlkey=tknnfy32xhp30a4bln4v3hxtq&dl=1
+    downsampled_016: https://www.dropbox.com/scl/fi/y2qcleq4mg7106qyft6kd/downsampled_016.zip?rlkey=knazcnnsqe0e0d58sldhuy3d9&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/t9i5vvwl9ecu8ltlyylb8/images_arw.zip?rlkey=tuym9zmtdefadrutyvbpkhqch&dl=1
+  iso102400_s1_00013:
+    downsampled_016: https://www.dropbox.com/scl/fi/w5hl8cqlyqder5vvzzidt/downsampled_016.zip?rlkey=f74opk5shyn02i9axiutajrfh&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/isujig28p9a4a0fzkb5lg/images_arw.zip?rlkey=9fpf9ehei1xxsm1iijdufures&dl=1
+  iso102400_s1_00020:
+    downsampled_016: https://www.dropbox.com/scl/fi/jeabp16vx4nwg3zouaev0/downsampled_016.zip?rlkey=1hguoyworl96b4awe46b0mbey&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/11z9luxe7yyq1vqajcdk1/images_arw.zip?rlkey=j3tmp5r2n0b3p1y0ctd7xmomj&dl=1
+  iso102400_s1_00030:
+    downsampled_016: https://www.dropbox.com/scl/fi/6b0sh9srxqhn94vufckkt/downsampled_016.zip?rlkey=0hrmhslfj8gsjmiqb4mrnwd2j&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/mxrf392od9pdv6ukf9l37/images_arw.zip?rlkey=968x0c03bjy8bfxh7o8zet3t6&dl=1
+  iso102400_s1_00050:
+    downsampled_016: https://www.dropbox.com/scl/fi/9z6oh5617kzfrk4984mos/downsampled_016.zip?rlkey=srzhsddf1xiiyb9t82xr5vkzj&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/52tmr48k2uzy05wodyexb/images_arw.zip?rlkey=ow6vrmz9nkkyrsqaqgy4f568x&dl=1
+  iso102400_s1_00080:
+    downsampled_016: https://www.dropbox.com/scl/fi/46vatugfk1r69pzrfqvb8/downsampled_016.zip?rlkey=pbbr6ckdggm8h8u9jufhi71rp&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/4t36mngnhs6j6gl8si6nx/images_arw.zip?rlkey=fp6rqqcki75sr61altsmvzkug&dl=1
+  iso102400_s1_00125:
+    downsampled_016: https://www.dropbox.com/scl/fi/kq0chd1aqcxn166nbxwd3/downsampled_016.zip?rlkey=n56b84yw6tg8mj0nfeh3ehhu8&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/ra9mz2wo97eibdewut0ud/images_arw.zip?rlkey=e1w3omew688pnr5lucxcdzeyq&dl=1
+  iso102400_s1_00200:
+    downsampled_016: https://www.dropbox.com/scl/fi/t095t7wcm57t0gf9xznr4/downsampled_016.zip?rlkey=38p4e0yastxwtu3lwpfny1e2b&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/qkbn7szjxef8d0cxz6ifq/images_arw.zip?rlkey=p9lswmrw7p718jhh6pto247oq&dl=1
+  iso102400_s1_00320:
+    downsampled_016: https://www.dropbox.com/scl/fi/ghvgymosuoisv7vb7npcb/downsampled_016.zip?rlkey=73zxngyuzumhbefdhh5tf1z5l&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/lo0s57trgs20tzfjqq6dz/images_arw.zip?rlkey=4ojevxa8gfo21ym6ypzuqklki&dl=1
+bc081_bookshelf:
+  iso102400_s1_00030:
+    downsampled_004: https://www.dropbox.com/scl/fi/7ggrpmivsnz2k57xoigqb/downsampled_004.zip?rlkey=qwftbxb43pc168wg4ri0vvtj9&dl=1
+    downsampled_016: https://www.dropbox.com/scl/fi/22q6bu540m6sv31esap17/downsampled_016.zip?rlkey=itgu706z8wyhxiyh48mp5kdmk&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/eu3ajjqbptdpwzro0onja/images_arw.zip?rlkey=obydvf1fgv2mnbr492np9lgon&dl=1
+  iso102400_s1_00050:
+    downsampled_016: https://www.dropbox.com/scl/fi/4sc7fxq2plbc8ktmkhmkl/downsampled_016.zip?rlkey=snf2vjkgyn6na1xer8qe9jkx7&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/gaopvdnxtz7mtqg8yi4h3/images_arw.zip?rlkey=x7y3go9nj3l9g4kdg15fctq5n&dl=1
+  iso102400_s1_00080:
+    downsampled_016: https://www.dropbox.com/scl/fi/ft1iot8fps7w14hfx4tul/downsampled_016.zip?rlkey=h97livhyiu20e9lmly4he8k8v&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/4rribp1bqznl2toei0oe6/images_arw.zip?rlkey=6rppircp73rf6gb7e6z5g1qvd&dl=1
+  iso102400_s1_00125:
+    downsampled_016: https://www.dropbox.com/scl/fi/nlzsjtfevvr1gutv9w2vy/downsampled_016.zip?rlkey=ea269sk37dkf45pqhnqdpolfy&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/ku6gd396ts5fbbdi4nn3h/images_arw.zip?rlkey=fl9ml3duez4f1cu1dspjptk1v&dl=1
+  iso102400_s1_00200:
+    downsampled_016: https://www.dropbox.com/scl/fi/ehr3mv6izrz3kxc2zyfof/downsampled_016.zip?rlkey=g4zhl8m4suoh21fuppfhs0d00&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/nhyochil83hujzk1di6mn/images_arw.zip?rlkey=984v44lgojd2vakez58ywjhx2&dl=1
+  iso102400_s1_00320:
+    downsampled_016: https://www.dropbox.com/scl/fi/pu24giej4nswjsq1xzqvt/downsampled_016.zip?rlkey=qrhlgw3twh02c4n0pgz5mc07h&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/yhaollnfxeqw7djknq7fj/images_arw.zip?rlkey=gx29x4sd4wqyn44gkg2bd1qf5&dl=1
+  iso102400_s1_00500:
+    downsampled_016: https://www.dropbox.com/scl/fi/jqk8etxjcv2ab2v405mil/downsampled_016.zip?rlkey=y6qu3wn9onu8nf8sqqdtj0uhs&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/0cjm74ejlex52z21dqkfa/images_arw.zip?rlkey=6pcw3agknezq6iwn30ycsu62q&dl=1
+  iso102400_s1_00800:
+    downsampled_016: https://www.dropbox.com/scl/fi/e2mmcc401v97moavo5r4a/downsampled_016.zip?rlkey=bx3hgef262s6dbtz1m5wj2k5r&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/m5y6deqpvao6gkezo73n3/images_arw.zip?rlkey=21ku5djosn7zrrx89ia8vnknm&dl=1
+  iso102400_s1_01250:
+    downsampled_016: https://www.dropbox.com/scl/fi/kk73oow1p0vlv9b8982o9/downsampled_016.zip?rlkey=01zajgk81vmd8g3yub6re8ca7&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/q3z3i22ug3tmxp7ds0woa/images_arw.zip?rlkey=2v5xtix7dqqqs2tm7siw6bbcj&dl=1
+bc082_library:
+  iso102400_s1_00015:
+    downsampled_004: https://www.dropbox.com/scl/fi/vxicsfo2quwovmk18afco/downsampled_004.zip?rlkey=zvf2nvxf4oemmlp6e8j40a66g&dl=1
+    downsampled_016: https://www.dropbox.com/scl/fi/6ipnl1h9x8uiuh2xnzri7/downsampled_016.zip?rlkey=sox6a7ffmjh6aitt2wbpwdtwe&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/c5g8q9klxw19d5qmt1nwm/images_arw.zip?rlkey=dxagj5umljaa26y2xfxtfi0od&dl=1
+  iso102400_s1_00025:
+    downsampled_016: https://www.dropbox.com/scl/fi/1y9fjv0m7gesfbhyc77wo/downsampled_016.zip?rlkey=uzzpxzz29yh4rnx7emjzrayit&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/kzebn9p58rxfo6xumm7rb/images_arw.zip?rlkey=a91a5seqgbjifcwwwyv1qzmzv&dl=1
+  iso102400_s1_00040:
+    downsampled_016: https://www.dropbox.com/scl/fi/zqi0v3u1wvxsj0byvubao/downsampled_016.zip?rlkey=x224hgl8m1zy7sjqmiuo5tvma&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/yv7hyjll6i1y96i2t8n0f/images_arw.zip?rlkey=h6g8242vbj35yzffwiercvief&dl=1
+  iso102400_s1_00060:
+    downsampled_016: https://www.dropbox.com/scl/fi/c91v33551o1bxv6xwroxb/downsampled_016.zip?rlkey=ofm14b38zc437osniqdo3xdgg&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/4370rd99fcyebdco642y5/images_arw.zip?rlkey=fgxooqsmasd2fnfn58on7yiyx&dl=1
+  iso102400_s1_00100:
+    downsampled_016: https://www.dropbox.com/scl/fi/7bjpdrmn0ffe1nnqy7erv/downsampled_016.zip?rlkey=xzkt6c8uyy58g9e01e9yj74cb&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/3r831xae1e4uuv0vsy6re/images_arw.zip?rlkey=zpt7jql3mzw925pdwvkrgjco4&dl=1
+  iso102400_s1_00160:
+    downsampled_016: https://www.dropbox.com/scl/fi/oy2sgztw354twlppr27ak/downsampled_016.zip?rlkey=bzkmgxxi7cc918719nr20dibb&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/g9y28t86xxbdh988zojx6/images_arw.zip?rlkey=y5hav3im37kl1xxwybe7o9eoz&dl=1
+  iso102400_s1_00250:
+    downsampled_016: https://www.dropbox.com/scl/fi/0ra0f0l3mwoyerd62s2f9/downsampled_016.zip?rlkey=8dbkg2orhqssgz03adgu03grm&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/j83k8p0vwogykyylm5djy/images_arw.zip?rlkey=jr53rzuxc8ns85sqr1gs9pktw&dl=1
+  iso102400_s1_00400:
+    downsampled_016: https://www.dropbox.com/scl/fi/h7w1bv116u4fwou10nj46/downsampled_016.zip?rlkey=9g0fi1ipwyoknrqq9nvsyizb9&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/fdawvqqhibkm2ogvfvrid/images_arw.zip?rlkey=zo8ykpndohxp4h6k1o01znr7i&dl=1
+  iso102400_s1_00640:
+    downsampled_016: https://www.dropbox.com/scl/fi/cjwb5n1ig6wnqqz74n713/downsampled_016.zip?rlkey=zmhkwbs09321bc6scoq9jd9rc&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/pjgckoni35wwk2r8s2sy8/images_arw.zip?rlkey=okiyoo8kqs8a346ex7jxrludo&dl=1
+bc083_kitchen:
+  iso102400_s1_00025:
+    downsampled_004: https://www.dropbox.com/scl/fi/sr9fyyf7sryk0d0lfgqfp/downsampled_004.zip?rlkey=60vvbdftadcv98se8gjow6v0x&dl=1
+    downsampled_016: https://www.dropbox.com/scl/fi/jcraixmiz53j9ogmro917/downsampled_016.zip?rlkey=pfaqik2vfmon9f8eaziag5cmu&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/imx4ot4jz7ftteer9wd1q/images_arw.zip?rlkey=raii301iz0f240kp69iy4perp&dl=1
+  iso102400_s1_00040:
+    downsampled_016: https://www.dropbox.com/scl/fi/i83v6tnm2yvtqr0s32omv/downsampled_016.zip?rlkey=xmqxz6m8ublay8wtigd4mdqcc&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/9ffri3bmse7rpt3krcp9n/images_arw.zip?rlkey=0f1uhgtgnzowr40zt0cwngm18&dl=1
+  iso102400_s1_00060:
+    downsampled_016: https://www.dropbox.com/scl/fi/61w1xg09rfzwh7rbh6q8d/downsampled_016.zip?rlkey=zjpq62oxks6cxxv1gphxgm1qd&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/buggi0u8is3202dujl9n5/images_arw.zip?rlkey=6dy83bnx2zj1ekrwdxaoezmcj&dl=1
+  iso102400_s1_00100:
+    downsampled_016: https://www.dropbox.com/scl/fi/afprb2a9ouhcgd6jlx0ln/downsampled_016.zip?rlkey=doo1zx84nactzkrwsgw9u5fsp&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/ke2bysstjwgkrliemqqw2/images_arw.zip?rlkey=p4ysg0uduqhh8icqez8ba01jv&dl=1
+  iso102400_s1_00160:
+    downsampled_016: https://www.dropbox.com/scl/fi/0gzt29usy7prqgj4xevdi/downsampled_016.zip?rlkey=aw7h70czb5cnispro1tpnpaes&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/7o87rlsr8uztfhkg70c5c/images_arw.zip?rlkey=vb0g3jx6wqkitlee2w7nk4u3k&dl=1
+  iso102400_s1_00250:
+    downsampled_016: https://www.dropbox.com/scl/fi/9bhfyo1r096urr1ztx4xc/downsampled_016.zip?rlkey=6fd4m068x8r3ssu2nxokwt145&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/7sterjcsw4mjwka4ymz2m/images_arw.zip?rlkey=3f41kje4enho5y0jdswhpu17g&dl=1
+  iso102400_s1_00400:
+    downsampled_016: https://www.dropbox.com/scl/fi/x5ty0v0r6idkcw1w2ou9v/downsampled_016.zip?rlkey=50b8mfyxnrt8p54cftak0i0n5&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/fjknc4ccrb30njka4xvnv/images_arw.zip?rlkey=6f65a8f98fjrpxawhyg4pzt75&dl=1
+  iso102400_s1_00640:
+    downsampled_016: https://www.dropbox.com/scl/fi/zhtsqe09sxdpq3grtg0wl/downsampled_016.zip?rlkey=jzzgu8j98l9dgu0mwcfkthlwr&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/5eeoxn23q5o4gyhu0s6xu/images_arw.zip?rlkey=3gnljddi7kqg37kb7avk4k9kh&dl=1
+  iso102400_s1_01000:
+    downsampled_016: https://www.dropbox.com/scl/fi/zdijvcbu8ry0ixefaxxoc/downsampled_016.zip?rlkey=hxeg4x0qwuui40jrswgwgyp03&dl=1
+    images_arw: https://www.dropbox.com/scl/fi/5235c78kktcqjfyvrto4o/images_arw.zip?rlkey=3sapq5ly1b77zl4k9d1e2pit9&dl=1

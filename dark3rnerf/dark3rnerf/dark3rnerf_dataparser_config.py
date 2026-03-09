@@ -1,0 +1,4 @@
+from nerfstudio.plugins.registry_dataparser import DataParserSpecification
+from dark3rnerf.dark3rnerf_dataparser import Dark3RNeRFDataParserConfig
+
+Dark3RNeRFDataParser = DataParserSpecification(config=Dark3RNeRFDataParserConfig())
