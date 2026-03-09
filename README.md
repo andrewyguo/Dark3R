@@ -311,5 +311,17 @@ The evaluation results are saved to `eval_depth.json` in the parent directory of
 **Note**: The script automatically handles shape mismatches by resizing predicted depths to match ground truth using bilinear interpolation.
 
 
+
 # Dark3R-NeRF 
 For instructions on how to setup and run Dark3R-NeRF, please see `dark3rnerf/README.md`.
+
+# Citation
+```
+            @article{guo2026dark3r,
+              title={Dark3R: Learning Structure from Motion in the Dark},
+              author={Andrew Y Guo and Anagh Malik and SaiKiran Tedla and Yutong Dai and Yiqian Qin and Zach Salehe and Benjamin Attal and Sotiris Nousias and Kyros Kutulakos and David B. Lindell},
+              year={2026},
+              journal={arXiv},
+              url={https://arxiv.org/abs/2603.05330},
+            }
+```
